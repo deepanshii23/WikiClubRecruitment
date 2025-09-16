@@ -1,0 +1,16 @@
+# Byte-compiled / cache files
+_pycache_/
+*.py[cod]
+
+# Virtual environments
+env/
+venv/
+.venv/
+
+# VS Code
+.vscode/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
